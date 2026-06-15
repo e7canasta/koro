@@ -1,0 +1,13 @@
+[package]
+name = "robo-detection"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+robo-core = { path = "../../foundation/robo-core" }
+robo-contracts = { path = "../../foundation/robo-contracts" }

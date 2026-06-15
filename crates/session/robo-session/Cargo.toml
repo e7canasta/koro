@@ -1,0 +1,20 @@
+[package]
+name = "robo-session"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+image.workspace = true
+robo-canvas-engine = { path = "../../imaging/robo-canvas-engine" }
+robo-config = { path = "../../config/robo-config" }
+robo-contracts = { path = "../../foundation/robo-contracts" }
+robo-detection = { path = "../../inference/robo-detection" }
+robo-geometry-engine = { path = "../../spatial/robo-geometry-engine" }
+robo-inference-engine = { path = "../../inference/robo-inference-engine" }
+robo-stream-engine = { path = "../../streaming/robo-stream-engine" }
+uuid.workspace = true

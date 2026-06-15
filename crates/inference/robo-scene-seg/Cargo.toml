@@ -1,0 +1,18 @@
+[package]
+name = "robo-scene-seg"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ndarray.workspace = true
+ort.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

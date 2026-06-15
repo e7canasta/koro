@@ -1,0 +1,20 @@
+[package]
+name = "robo-inference-engine"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+robo-contracts = { path = "../../foundation/robo-contracts" }
+robo-core = { path = "../../foundation/robo-core" }
+ultralytics-inference.workspace = true
+image.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+ndarray.workspace = true

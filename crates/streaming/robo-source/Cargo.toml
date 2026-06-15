@@ -1,0 +1,13 @@
+[package]
+name = "robo-source"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+robo-core = { path = "../../foundation/robo-core" }
+tokio = { workspace = true, features = ["sync", "rt", "process"] }
+image.workspace = true
+tracing = "0.1"
+anyhow.workspace = true

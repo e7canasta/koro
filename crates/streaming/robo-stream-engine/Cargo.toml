@@ -1,0 +1,12 @@
+[package]
+name = "robo-stream-engine"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+robo-contracts = { path = "../../foundation/robo-contracts" }

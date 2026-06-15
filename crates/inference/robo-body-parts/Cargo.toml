@@ -1,0 +1,19 @@
+[package]
+name = "robo-body-parts"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ndarray.workspace = true
+ort.workspace = true
+robo-spatial = { path = "../../spatial/robo-spatial" }
+tracing = "0.1"
+
+[dev-dependencies]
+tempfile.workspace = true
