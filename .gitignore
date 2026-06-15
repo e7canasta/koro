@@ -1,0 +1,20 @@
+# Rust
+/target/
+**/*.rs.bk
+**/*.log
+**/*.prof
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Editors
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.*local
